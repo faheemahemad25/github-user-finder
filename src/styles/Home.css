@@ -1,0 +1,228 @@
+/* =========================================
+   HEADER 
+============================================ */
+.header {
+    width: 100%;
+    height: var(--header-height);
+    /* 64px */
+    background-color: var(--bg-secondary);
+}
+/* --------------------------------
+        HEADER CONTAINER
+-------------------------------- */
+.header-container {
+    /* width: var(--container-width);
+    margin: auto; *//* still using via utility class */
+    height: 100%;/* must otherwise it leave little bit height of parent */
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+
+.brand-logo-image-container {
+    width: 3.6rem;
+    height: 3.6rem;
+}
+
+.github-logo-img {
+    width: 100%;
+    height: 100%;
+}
+
+.github-logo-img:hover {
+    cursor: pointer;
+}
+
+.brand-name-container {
+    font-size: var(--font-size-base);
+    color: var(--text-secondary);
+}
+
+
+/* =========================================
+   SEARCH FORM
+============================================ */
+.search-form {
+    margin: auto;
+    width: 60rem;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+
+}
+
+/* --------------------------------
+        SEARCH INPUT
+-------------------------------- */
+
+.search-input {
+    flex: 1;
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--spacing-xs);
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-lg);
+    color: var(--text-primary); /* when type that text color */
+    outline: none;/* default focus border input elements removed ke liye we use outline property. */
+}
+
+/* Placeholder */
+.search-input::placeholder {
+    color: var(--text-muted);
+    font-size: var(--font-size-base);
+}
+
+.search-input:hover {
+    border: 1px solid var(--border-color-light)
+}
+
+/* Custom focus border create */
+.search-input:focus {
+    border: 1px solid var(--border-color-lighter);
+}
+
+/* --------------------------------
+        SEARCH BUTTON
+-------------------------------- */
+
+.search-btn {
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--spacing-xs);
+    font-size: var(--font-size-base);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-lg);
+    
+    color: var(--text-muted);
+    background-color: var(--bg-surface);
+}
+
+.search-btn:hover {
+    border: 1px solid var(--border-color-light);
+    cursor: pointer;
+
+}
+
+.search-btn:focus {
+    transform: scale(0.95);
+    background-color: var(--bg-primary);
+}
+
+/* for press then what for press we use active or touch then active use*/
+.search-btn:active {
+    transform: scale(0.95);
+    background-color: var(--bg-primary);
+}
+
+/* =========================================
+   USERs LIST CONTAINER 
+============================================ */
+
+/* --------------------------------------------------------------------------------------------------------------------------
+    1.WELCOME MESSAGE CONTAINER  &  2.EMPTY DATA : NO USER FOUND MESSAGE CONTAINER  COMMON LAYPUT BOTH SO SAME CSS
+-------------------------------------------------------------------------------------------------------------------------- */
+.center{text-align: center;}
+
+.search-time-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-md);
+    /* padding: 50px 20px; */
+}
+
+.search-time-icon {
+    /* font-size: 45px; */
+      font-size: 6rem;
+    color: var(--bg-surface);
+}
+
+.search-time-title {
+    /* font-size: 24px; */
+      color: var(--text-secondary);
+    font-size: var(--font-size-lg);
+}
+
+.search-time-desc {
+    /* font-size: 15px;
+    line-height: 1.6;
+    text-align: center; */
+    text-align: center;
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+    line-height: var(--line-height-normal);
+}
+
+/* --------------------------------
+   LOADING MESSAGE CONTAINER
+-------------------------------- */
+
+/* --------------------------------
+   ERROR MESSAGE CONTAINER
+-------------------------------- */
+
+
+/* --------------------------------
+    USERS FOUND 
+-------------------------------- */
+.total-user-count {
+    color: var(--text-primary);
+    font-size: var(--font-size-base);
+    padding-block: var(--spacing-sm);
+    margin: var(--spacing-md);
+}
+
+/* --------------------------------
+    USERs CARD CONTAINER
+-------------------------------- */
+.card-container a {
+    text-decoration: none;
+}
+/* or direct explicitly className give and remove link underline vai text-decoration property*/
+.linkElement {
+    text-decoration: none;
+}
+
+.card {
+    border: 1px solid var(--border-color);
+    padding: var(--spacing-md) var(--spacing-md);
+    margin: var(--spacing-md);
+    display: flex;
+    gap: var(--spacing-sm);
+    border-radius: var(--radius-md);
+
+}
+
+/* 📗🔖When parent mouse hover then particular child element lool like this */
+.card:hover .card-user-name {
+    text-decoration: underline;
+}
+
+.card-user-img {
+    width: 48px;
+    height: 48px;
+    border-radius: 100%;
+    border: 1px solid var(--border-color);
+}
+
+.card-usertextInfo-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    text-decoration: none;
+}
+
+.card-user-name {
+    /* color: var(--text-secondary); */
+    color: var(--color-info);
+    font-size: var(--font-size-base);
+    text-decoration: none;
+}
+
+.card-user-id {
+    color: var(--text-muted);
+    text-decoration: none;
+}

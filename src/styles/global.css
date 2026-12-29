@@ -1,0 +1,466 @@
+/* ==================================================
+   1. CSS RESET
+================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    /* box-sizing: content-box; by default now padding is added exludely and expand like header 64px padding 16 so 64+16+16 = 96px but we want take 32px from our 64px then that's why use border-box 👇*/
+    box-sizing: border-box;
+    /* Whatever height or width I specify the Element, take the padding and border from that specified/declared size. */
+}
+
+
+/* ==================================================
+   2. Root Selector / ROOT VARIABLES 
+================================================== */
+
+:root {
+
+    /* --------------------------------
+       2.1 COLORS
+    -------------------------------- */
+
+    /* Background */
+    --bg-primary: #0d1117;
+    --bg-secondary: #161b22;
+    --bg-surface: #21262d;
+
+    /* Text */
+    --text-primary: #f0f6fc;
+    --text-secondary: #8b949e;
+    --text-secondary-light: #C9D1D9;
+    --text-muted: #6e7681;
+
+    /* Borders */
+    --border-color: #30363d;
+    --border-color-dark: #21262d;
+    --border-color-darker: #1a212a;
+    --border-color-light: #484f58;
+    /* More visible */
+    --border-color-lighter: #6e7681;
+    /* Most visible */
+
+    /* Action / Status */
+    --color-success: #3fb950;
+    --color-danger: #f85149;
+    --color-warning: #d29922;
+    --color-info: #58a6ff;
+
+
+    /* --------------------------------
+       2.2 TYPOGRAPHY / TEXT STYLE
+    -------------------------------- */
+
+    --font-style-primary: Arial, sans-serif;
+
+    --font-size-xs: 1.2rem;
+    --font-size-sm: 1.4rem;
+    --font-size-base: 1.6rem;
+    --font-size-lg: 1.8rem;
+    --font-size-xl: 2rem;
+    --font-size-2xl: 2.4rem;
+    --font-size-3xl: 3.2rem;
+    --font-size-4xl: 4rem;
+
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    --line-height-tight: 1.2;
+    --line-height-normal: 1.5;
+    --line-height-relaxed: 1.75;
+
+
+    /* --------------------------------
+       2.3 SPACING
+    -------------------------------- */
+
+    --spacing-xs: 0.4rem;
+    --spacing-sm: 0.8rem;
+    --spacing-md: 1.6rem;
+    --spacing-lg: 2.4rem;
+    --spacing-xl: 3.2rem;
+    --spacing-2xl: 4.8rem;
+
+
+    /* --------------------------------
+       2.4 BORDER RADIUS
+    -------------------------------- */
+
+    --radius-sm: 0.4rem;
+    --radius-md: 0.8rem;
+    --radius-lg: 1.2rem;
+    --radius-xl: 1.6rem;
+    --radius-full: 9999px;
+
+
+    /* --------------------------------
+       2.5 SHADOWS
+    -------------------------------- */
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.4);
+
+
+    /* --------------------------------
+       2.6 LAYOUT ELEMENTS SIZE
+    -------------------------------- */
+
+    --container-width: 120rem;
+    --header-height: 6.4rem;
+
+
+    /* --------------------------------
+       2.7 TRANSITIONS
+    -------------------------------- */
+
+    --transition-slow: 850ms ease;
+    --transition-normal: 250ms ease;
+    --transition-fast: 150ms ease;
+
+
+    /* --------------------------------
+       2.8 Z-INDEX
+    -------------------------------- */
+
+    --z-dropdown: 100;
+    --z-sticky: 200;
+    --z-modal: 300;
+    --z-tooltip: 400;
+
+}
+
+
+/* ==================================================
+   3. HTML Element
+================================================== */
+
+html {
+    font-size: 62.5%;
+    /* scroll-behavior: smooth; */
+}
+
+/* ==================================================
+   4.  BODY Element
+================================================== */
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-style-primary);
+
+    /* min-height: 100vh; */
+    /* font-size: var(--font-size-base); */
+    /* line-height: var(--line-height-normal); */
+}
+
+
+
+/* ==================================================
+   5. GLOBAL ELEMENTS STYLES
+================================================== */
+/**📗🔖 Global means “applicable across the entire website or application,” rather than limited to one specific component or page. */
+
+/* --------------------------------
+   5.1 GLOBAL TEXT ELEMENT STYLES
+-------------------------------- */
+/* 
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-tight);
+}
+
+h1 {
+    font-size: var(--font-size-3xl);
+}
+
+h2 {
+    font-size: var(--font-size-2xl);
+}
+
+h3 {
+    font-size: var(--font-size-xl);
+}
+
+p {
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-normal);
+}
+
+a {
+    color: var(--color-link);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+} */
+
+
+/* --------------------------------
+   5.2 GLOBAL IMAGE ELEMENT STYLES
+-------------------------------- */
+
+/* img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+} */
+
+/* --------------------------------
+   5.3 GLOBAL BUTTON ELEMENT STYLES
+-------------------------------- */
+/* 
+button {
+    font: inherit;
+    cursor: pointer;
+} */
+
+
+/* --------------------------------
+   5.4 GLOBAL input ELEMENT STYLES
+-------------------------------- */
+/* 
+input,
+textarea,
+select {
+    font: inherit;
+    color: inherit;
+    font-size: var(--font-size-base);
+}
+
+input,
+textarea,
+select {
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-sm) var(--spacing-md);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid var(--color-link);
+    outline-offset: 2px;
+} */
+
+
+/* ==================================================
+   6. LAYOUT UTILITIES STYLES
+================================================== */
+
+.container {
+    width: var(--container-width);
+    margin: auto;
+    /* border: 2px solid red; */
+}
+
+.section {
+    padding-block: var(--spacing-2xl);
+}
+
+.brr {
+    border: 2px solid red;
+}
+
+.blue {
+    border: 2px solid blue;
+}
+
+.green {
+    border: 2px solid green;
+}
+
+.yellow {
+    border: 2px solid yellow;
+}
+
+
+/* ==================================================
+   7. REUSABLE COMPONENT STYLES
+================================================== */
+
+/* User Card */
+
+.user-card {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    box-shadow: var(--shadow-md);
+}
+
+/* Primary Button */
+
+.button {
+    background-color: var(--color-primary);
+    color: #ffffff;
+
+    padding: var(--spacing-sm) var(--spacing-lg);
+
+    border: none;
+    border-radius: var(--radius-md);
+
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+
+    transition: var(--transition-normal);
+}
+
+.button:hover {
+    background-color: var(--color-primary-hover);
+}
+
+
+/* ==================================================
+   8. RESPONSIVE DESIGN
+================================================== */
+
+/* Tablet */
+@media (max-width:768px) {
+    html {
+        font-size: 50%;
+        /* border: 2px solid red; */
+    }
+
+
+    /* ==========================================================
+                HOME PAGE
+    ==========================================================*/
+
+    /* ---------- 1. Header section --------- */
+    .header-container {
+        width: 100%;
+        /* before this was 1200px */
+        padding-inline: var(--spacing-md);
+    }
+
+    /* ---------- 2. Search form section --------- */
+    .search-container {
+        width: 100%;
+        /* before this was 1200px */
+    }
+
+    .search-form {
+        width: 90%;
+        /* before this was 600px */
+    }
+    .search-input {
+        font-size: 16px; 
+         padding: var(--spacing-md) var(--spacing-sm);
+    }
+    .search-btn {
+        font-size: 16px;
+    }
+
+    /* ---------- 3. Users list section --------- */
+    .usersList-super-container {
+        width: 100%;
+        /* before this was 1200px */
+    }
+
+
+
+
+    /* ==========================================================
+                PROFILE PAGE
+    ==========================================================*/
+
+    /* -------- 1. Header section --------*/
+    .header-search-container {
+        display: none;
+    }
+
+    .header-actions-container .icon-style {
+        display: none;
+    }
+
+    /* -------- 2. Navigation section --------*/
+    .navigation-container {
+        padding: var(--spacing-sm);
+    }
+    .navigation-container .icon-container:nth-child(n+3){
+        display: none;
+        /* n + 3 mtlb  3se lekar next sabhi hide kr do. bcz i want to show only two. */
+    }
+
+
+    /* -------- 3. User Info section --------*/
+    .user-section {
+        width: 100%;
+        /* before this was 1200px */
+        grid-template-columns: 1fr;
+        padding-block: 0px;
+    }
+
+
+
+    /* -------- left column --------*/
+    .user-super-container {
+        width: 100%;
+        padding: var(--spacing-xl) var(--spacing-sm);
+       
+    }
+
+    .user-info-container {
+        width: 100%;
+    }
+
+    .user-img-name-container {
+        display: flex;
+        align-items: center;
+        gap: var(--spacing-md);
+        padding: var(--spacing-md);
+    }
+
+    .user-image-container {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 0px;
+    }
+
+    .user-full-name {
+        font-size: var(--font-size-3xl);
+    }
+
+    .user-username {
+        font-size: var(--font-size-xl);
+    }
+
+    .user-bio {
+        font-size: var(--font-size-base);
+    }
+
+
+    /* -------- right colum -------- */
+    .repos-super-container {
+        width: 100%;
+        padding: var(--spacing-xl) var(--spacing-sm);
+        border-top: 1px solid var(--border-color);
+    }
+
+    .repo-title {
+        padding-inline: var(--spacing-sm);
+        color: var(--text-secondary);
+        font-size: var(--font-size-base);
+        font-weight: var(--font-weight-bold);
+    }
+
+    .repos-container {
+        gap: var(--spacing-sm);
+        grid-template-columns: 1fr;
+    }
+
+    .repo-card {
+        padding: var(--spacing-sm);
+    }
+    
+
+}

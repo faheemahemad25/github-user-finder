@@ -1,0 +1,356 @@
+.chip{
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    background-color: var(--bg-surface);
+    padding: var(--spacing-xs) var(--spacing-sm);
+}
+.chip-public{
+    color: var(--text-secondary);
+}
+/* =========================================
+               1. HEADER 
+============================================ */
+
+/* ----------- header common css ----------- */
+.justify-center {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.icon-style {
+    font-size: var(--font-size-2xl);
+    color: var(--text-primary);
+    padding: var(--spacing-sm);
+    box-sizing: content-box;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+}
+
+.icon-style:hover {
+    background-color: var(--bg-surface);
+}
+
+.blue{
+    border: 1px solid blue;
+}
+
+/* ----------- common css End ----------- */
+
+/* =================== Header =================== */
+.header-profile {
+    height: 6.4rem;
+    padding: var(--spacing-sm) var(--spacing-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* 1 */
+.header-brand-container {}
+
+.brand-logo-image-container {
+    display: block;
+    width: 3.6rem;
+    height: 3.6rem;
+}
+
+.github-logo-img {
+    width: 100%;
+    height: 100%;
+}
+
+.github-logo-img:hover {
+    cursor: pointer;
+}
+
+.header-username {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary-light);
+    font-weight: var(--font-weight-semibold);
+}
+
+/* 2 */
+.header-search-container {
+
+}
+
+.search-input-profile {
+    width: 50rem;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--spacing-xs);
+    background-color: var(--bg-secondary);
+    font-size: var(--font-size-base);
+    border: 1px solid var(--border-color);
+    outline: none;
+    /* default focus border input elements removed ke liye we use outline property. */
+    color: var(--text-primary);
+    /* when type that text color */
+    box-shadow: var(--shadow-lg);
+}
+
+/* Placeholder */
+.search-input-profile::placeholder {
+    color: var(--text-muted);
+}
+
+.search-input-profile:hover {
+    border: 1px solid var(--border-color-light)
+}
+
+/* Custom focus border create */
+.search-input-profile:focus {
+    border: 1px solid var(--border-color-lighter)
+}
+
+/* 3 */
+.header-actions-container {}
+
+.profile-user-login-img {
+    width: 36px;
+    height: 36px;
+    border-radius: 100%;
+    border: 1px solid var(--border-color);
+}
+
+
+/* =========================================
+              2. NAVIGATION 
+============================================ */
+.navigation-container {
+    padding: var(--spacing-md) var(--spacing-lg);
+    display: flex;
+    gap: var(--spacing-md);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.icon-container {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+
+    position: relative;
+}
+
+/* Underline */
+.icon-container::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: -10px;
+
+    width: 100%;
+    height: 1px;
+
+    background-color: var(--color-danger);
+
+    transform: scaleX(0);
+    /* transition: transform 0.2s ease; */
+}
+
+/* Hover underline */
+.icon-container:hover::after {
+    transform: scaleX(1);
+}
+
+/* Permanent underline for active tab */
+.icon-container.active::after {
+    transform: scaleX(1);
+}
+
+
+.icon-img {
+    width: 16px;
+    height: 16px;
+    filter: invert(60%);
+    /* black png image to white convert we use filter css property */
+}
+
+.icon-text {
+    font-size: var(--font-size-base);
+    color: var(--text-secondary-light);
+    word-break: break-all;
+}
+
+.count {
+    font-size: var(--font-size-xs);
+    background-color: var(--bg-surface);
+    padding: var(--spacing-xs);
+    border-radius: var(--radius-md);
+
+}
+
+/* =========================================
+            3. USER PROFILE INFO CONTAINER
+============================================ */
+.user-section {
+    /* width: 120rem ; *//*still apply via ultility  */
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    /* gap: var(--spacing-md); */
+
+}
+
+/* ---------------------------------------------------------------
+            3.1 USER PROFILE INFO CONTAINER / LEFT COLUMN
+---------------------------------------------------------------- */
+
+/* ----------- LEFT COLUMN common css ----------- */
+.flex{
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+/* ----------- LEFT COLUMN common css End ----------- */
+
+.user-super-container{
+  padding: var(--spacing-md);
+}
+
+.user-info-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+/* user image */
+.user-image-container {
+    display: block;
+    width: 100%;
+    height: 250px;
+    border-radius: 100%;
+    border: 2px solid var(--border-color);
+    margin-bottom: var(--spacing-md);
+}
+
+.user-logo-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 100%;
+}
+
+/* user name */
+.user-full-name {
+    color: var(--text-secondary-light);
+    font-size: var(--font-size-2xl);
+}
+.user-username{
+    color: var(--text-secondary);
+    font-size: var(--font-size-base);
+}
+.user-bio{
+    color: var(--text-secondary-light);
+    font-size: var(--font-size-sm);
+}
+
+
+/* follow buttom */
+.follow-btn {
+    width: 100%;
+    padding: var(--spacing-sm) var(--spacing-xl);
+    border-radius: var(--spacing-sm);
+    background-color: var(--bg-surface);
+    color: var(--text-secondary-light);
+    font-size: var(--font-size-base);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-lg);
+
+}
+
+.follow-btn:hover {
+    border: 1px solid var(--border-color-light);
+    cursor: pointer;
+}
+.follow-btn:active {
+    transform: scale(0.95);
+}
+
+/* followers - following */
+.followers-following-text{
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+}
+.followers-following-text-space{
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.socialLink{
+    text-decoration: none;
+    cursor: pointer;
+}
+.socialLink:hover{
+    text-decoration: underline;
+    color: var(--color-info);
+}
+
+
+/* --------------------------------------------------------
+    3.2  USER REPOS INFO CONTAINER / RIGHT COLUMN
+-------------------------------------------------------- */
+.repos-super-container {
+    padding: var(--spacing-md);
+}
+/* ----- repo-title ------ */
+.repo-title{
+    padding: var(--spacing-md);
+    color: var(--text-primary);
+    font-size: var(--font-size-sm);
+}
+.repos-container{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  /* grid-template-columns: repeat(2, minmax(0, 1fr)); */
+  gap: var(--spacing-md);
+}
+
+.repo-card{
+    border: 1px solid var(--border-color);
+    padding: var(--spacing-md);
+    border-radius: var(--spacing-sm);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    background-color: var(--bg-secondary);
+}
+/*--------------- repo card header --------------- */
+.repo-card-header{
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+.repo-name{
+    color: var(--color-info);
+
+}
+.respo-des{
+    color: var(--text-secondary);
+    font-size: var(--font-size-xs);
+}
+/*--------------- repo card footer --------------- */
+.repo-card-footer{
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+.repo-language{
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+}
+.repo-icon-container{
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+}
+.repo-icon-img{
+    filter: invert(60%);
+}
+.repo-icon-text{
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+}
