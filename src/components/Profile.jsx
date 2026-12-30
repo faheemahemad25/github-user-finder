@@ -103,7 +103,7 @@ const Profile = () => {
                     <picture className="brand-logo-image-container">
                         <img
                             className="github-logo-img"
-                            src="/images/github-logo-img.png"
+                            src={`/github-user-finder/images/github-logo-img.png`}
                             alt="github-logo-image"
                             onClick={() => window.location.reload()}
                         />
@@ -135,7 +135,7 @@ const Profile = () => {
             <section className="navigation-container">
                 <div className="icon-container active">
                     <img
-                        src="/images/action-navigation-images/Overview.png"
+                        src={`/github-user-finder/images/action-navigation-images/Overview.png`}
                         alt="overviewIcon"
                         className="icon-img"
                     />
@@ -143,7 +143,7 @@ const Profile = () => {
                 </div>
                 <div className="icon-container ">
                     <img
-                        src="/images/action-navigation-images/Repositories.png"
+                        src={`/github-user-finder/images/action-navigation-images/Repositories.png`}
                         alt="repositories"
                         className="icon-img"
                     />
@@ -152,7 +152,7 @@ const Profile = () => {
                 </div>
                 <div className="icon-container ">
                     <img
-                        src="/images/action-navigation-images/Projects.png"
+                        src={`/github-user-finder/images/action-navigation-images/Projects.png`}
                         alt="repositories"
                         className="icon-img"
                     />
@@ -160,7 +160,7 @@ const Profile = () => {
                 </div>
                 <div className="icon-container ">
                     <img
-                        src="/images/action-navigation-images/Packages.png"
+                        src={`/github-user-finder/images/action-navigation-images/Packages.png`}
                         alt="repositories"
                         className="icon-img"
                     />
@@ -168,7 +168,7 @@ const Profile = () => {
                 </div>
                 <div className="icon-container ">
                     <img
-                        src="/images/action-navigation-images/Stars.png"
+                        src={`/github-user-finder/images/action-navigation-images/Stars.png`}
                         alt="repositories"
                         className="icon-img"
                     />
@@ -212,7 +212,7 @@ const Profile = () => {
                                 </p>
                                 <div className="flex">
                                     <img
-                                        src="/images/user-info-images/followers-following.png"
+                                        src={`/github-user-finder/images/user-info-images/followers-following.png`}
                                         alt="overviewIcon"
                                         className="icon-img"
                                     />
@@ -229,7 +229,7 @@ const Profile = () => {
                                 {user.company && (
                                     <div className="flex">
                                         <img
-                                            src="/images/user-info-images/company.png"
+                                            src={`/github-user-finder/images/user-info-images/company.png`}
                                             alt="companyIcon"
                                             className="icon-img"
                                         />
@@ -239,7 +239,7 @@ const Profile = () => {
                                 {user.location && (
                                     <div className="flex">
                                         <img
-                                            src="/images/user-info-images/location.png"
+                                            src={`/github-user-finder/images/user-info-images/location.png`}
                                             alt="locationIcon"
                                             className="icon-img"
                                         />
@@ -249,7 +249,7 @@ const Profile = () => {
                                 {user.email && (
                                     <div className="flex">
                                         <img
-                                            src="/images/user-info-images/email.png"
+                                            src={`/github-user-finder/images/user-info-images/email.png`}
                                             alt="emailIcon"
                                             className="icon-img"
                                         />
@@ -259,7 +259,7 @@ const Profile = () => {
                                 {user.blog && (
                                     <div className="flex">
                                         <img
-                                            src="/images/user-info-images/link.png"
+                                            src={`/github-user-finder/images/user-info-images/link.png`}
                                             alt="websiteLinkIcon"
                                             className="icon-img"
                                         />
@@ -275,7 +275,7 @@ const Profile = () => {
                                 {user.linkedin_username && (
                                     <div className="flex">
                                         <img
-                                            src="/images/user-info-images/linkedin.png"
+                                            src={`/github-user-finder/images/user-info-images/linkedin.png`}
                                             alt="linkedinIcon"
                                             className="icon-img"
                                         />
@@ -285,7 +285,7 @@ const Profile = () => {
                                 {user.twitter_username && (
                                     <div className="flex">
                                         <img
-                                            src="/images/user-info-images/x.png"
+                                            src={`/github-user-finder/images/user-info-images/x.png`}
                                             alt="XIcon"
                                             className="icon-img"
                                         />
@@ -321,7 +321,7 @@ const Profile = () => {
                                         <div key={repo.id} className="repo-card">
                                             <div className="repo-card-header">
                                                 <img
-                                                    src="/images/action-navigation-images/Repositories.png"
+                                                    src={`/github-user-finder/images/action-navigation-images/Repositories.png`}
                                                     alt="overviewIcon"
                                                     className="icon-img"
                                                 />
@@ -333,7 +333,7 @@ const Profile = () => {
                                                 <span className="repo-language">{repo.language}</span>
                                                 <div className="repo-icon-container">
                                                     <img
-                                                        src="/images/action-navigation-images/Stars.png"
+                                                        src={`/github-user-finder/images/action-navigation-images/Stars.png`}
                                                         alt="overviewIcon"
                                                         className="repo-icon-img"
                                                     />
@@ -341,7 +341,7 @@ const Profile = () => {
                                                 </div>
                                                 <div className="repo-icon-container">
                                                     <img
-                                                        src="/images/user-info-images/fork.png"
+                                                        src={`/github-user-finder/images/user-info-images/fork.png`}
                                                         alt="overviewIcon"
                                                         className="repo-icon-img"
                                                     />

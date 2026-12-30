@@ -74,7 +74,7 @@ const Home = () => {
                     <div className="brand-logo-image-container">
                         <img
                             className="github-logo-img"
-                            src="/images/github-logo-img.png"
+                            src="./images/github-logo-img.png"
                             alt="github-logo-image"
                             onClick={() => window.location.reload()}
                         />
@@ -167,7 +167,6 @@ const Home = () => {
                                         <div className="card-container" key={id}>
                                             <Link
                                                 to={`/profile/${user.login}`}
-                                                target="_blank"
                                                 className="linkElement"
                                             >
                                                 <div className="card ">
